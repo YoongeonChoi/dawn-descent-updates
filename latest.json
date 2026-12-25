@@ -1,23 +1,23 @@
 {
- "version": "1.2.3",
+ "version": "1.2.4",
  "base": "1.2.0",
  "files": [
   {
-   "name": "1.2.3-1.pck",
-   "size": 663156,
-   "sha256": "6cc811460742f7d23b585512c0f404acf560afca56f44ffaca8975f6ba528749"
+   "name": "1.2.4-1.pck",
+   "size": 665456,
+   "sha256": "cf077db6e50fa4a5ffe0cbb592267fad60bc665f6b9b472b09ce759e05985015"
   }
  ],
  "notes": {
   "ko": [
-   "동료가 세워 둔 차를 막히지 않고 몰고 나옵니다",
-   "동료가 급한 모퉁이 앞에서 미리 속도를 줄이고, 넓은 터는 문으로 드나듭니다",
-   "부른 차가 담장 안까지 들어옵니다"
+   "차가 가볍게 치고 나가고 핸들이 바로 듣습니다",
+   "동료가 악셀을 고르게 밟고 더 빨리 갑니다",
+   "직접 몰 때는 주차된 차의 진짜 크기에 닿고, 서 있다가도 밀고 나갈 수 있습니다"
   ],
   "en": [
-   "Companions get parked cars out of tight places",
-   "They slow down before sharp corners and use the gates of large yards",
-   "A car that was called comes in through the fence to you"
+   "Cars pull away lightly and answer the wheel at once",
+   "Companions keep a steady foot and drive faster",
+   "At the wheel you touch parked cars where they really are, and can push them from standstill"
   ]
  },
  "page": "https://github.com/YoongeonChoi/dawn-descent-updates"
