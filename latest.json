@@ -1,0 +1,20 @@
+{
+ "version": "1.2.0",
+ "base": "1.2.0",
+ "files": [],
+ "notes": {
+  "ko": [
+   "게임이 새 버전을 스스로 받습니다. 이제 새로 설치하지 않아도 됩니다",
+   "차마다 무게가 있습니다. 가속과 제동이 다르고, 박으면 세워 둔 차가 밀리고 돕니다",
+   "부른 헬기가 사람 머리 위에 내리지 않고, 차는 바로 앞까지 옵니다",
+   "울타리에 댄 차가 울타리 앞에 그려지던 것을 고쳤습니다"
+  ],
+  "en": [
+   "The game fetches new versions by itself. No more installing by hand",
+   "Cars have weight: they gather speed and brake differently, and push parked cars away",
+   "A helicopter that was called no longer lands on people, and cars pull up beside you",
+   "A fence hides the car that touches it"
+  ]
+ },
+ "page": "https://github.com/YoongeonChoi/dawn-descent-updates"
+}
