@@ -1,23 +1,23 @@
 {
- "version": "1.2.4",
+ "version": "1.3.0",
  "base": "1.2.0",
  "files": [
   {
-   "name": "1.2.4-1.pck",
-   "size": 665456,
-   "sha256": "cf077db6e50fa4a5ffe0cbb592267fad60bc665f6b9b472b09ce759e05985015"
+   "name": "1.3.0-1.pck",
+   "size": 7185728,
+   "sha256": "1a82e40f1a1c433ffc5016e3b034c795b24c17f01a2759bfb88a416bb350b8ef"
   }
  ],
  "notes": {
   "ko": [
-   "차가 가볍게 치고 나가고 핸들이 바로 듣습니다",
-   "동료가 악셀을 고르게 밟고 더 빨리 갑니다",
-   "직접 몰 때는 주차된 차의 진짜 크기에 닿고, 서 있다가도 밀고 나갈 수 있습니다"
+   "사람이 3D 모델이 되었습니다. 어느 쪽으로든 매끄럽게 돌고, 걸음과 동작이 이어집니다",
+   "그림자가 지금 자세를 따르고, 밤에는 등불이 몸을 비춥니다",
+   "불면자의 옷에 때와 피가 몸을 따라 붙어 있습니다"
   ],
   "en": [
-   "Cars pull away lightly and answer the wheel at once",
-   "Companions keep a steady foot and drive faster",
-   "At the wheel you touch parked cars where they really are, and can push them from standstill"
+   "People are 3D models: they turn smoothly any way, and one movement flows into the next",
+   "Shadows follow the pose, and lamps light the body at night",
+   "Dirt and blood stay where they are on the clothes of the infected"
   ]
  },
  "page": "https://github.com/YoongeonChoi/dawn-descent-updates"
