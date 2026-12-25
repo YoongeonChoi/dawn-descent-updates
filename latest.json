@@ -1,25 +1,23 @@
 {
- "version": "1.2.2",
+ "version": "1.2.3",
  "base": "1.2.0",
  "files": [
   {
-   "name": "1.2.2-1.pck",
-   "size": 599620,
-   "sha256": "86d1958c90769e2e178181184f6362a87643545542a426c612ac5e205cd7635b"
+   "name": "1.2.3-1.pck",
+   "size": 663156,
+   "sha256": "6cc811460742f7d23b585512c0f404acf560afca56f44ffaca8975f6ba528749"
   }
  ],
  "notes": {
   "ko": [
-   "마당에 들어온 차를 정비공 둘이 알아서 고치고 연료를 채웁니다",
-   "부대 지정: 사람을 고르고 Ctrl+2~0. 빈손이나 차에서 1은 경호대, 2~0은 부대를 부릅니다",
-   "1번을 다시 누르면 총을 넣습니다. Q로 다시 꺼냅니다",
-   "엔진 소리를 새로 만들었습니다. 동료가 악셀을 떼었다 밟아도 떨리지 않습니다"
+   "동료가 세워 둔 차를 막히지 않고 몰고 나옵니다",
+   "동료가 급한 모퉁이 앞에서 미리 속도를 줄이고, 넓은 터는 문으로 드나듭니다",
+   "부른 차가 담장 안까지 들어옵니다"
   ],
   "en": [
-   "Two mechanics repair and fill every car that comes into the yard",
-   "Groups: choose people and press Ctrl+2 to 0. With bare hands or in a car 1 calls the bodyguard, 2 to 0 the groups",
-   "Press 1 again to put the rifle away. Q takes it out",
-   "New engine sounds that no longer tremble when a companion drives"
+   "Companions get parked cars out of tight places",
+   "They slow down before sharp corners and use the gates of large yards",
+   "A car that was called comes in through the fence to you"
   ]
  },
  "page": "https://github.com/YoongeonChoi/dawn-descent-updates"
