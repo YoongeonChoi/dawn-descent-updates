@@ -1,35 +1,27 @@
 {
- "version": "2.2.0",
+ "version": "2.2.1",
  "base": "1.2.0",
  "files": [
   {
-   "name": "2.2.0-1.pck",
-   "size": 44181360,
-   "sha256": "b6cfa28958e029a2590181ab7e227761fd98dbaaa53b566f42f1400e1bb32256"
+   "name": "2.2.1-1.pck",
+   "size": 45778208,
+   "sha256": "14c80d0508493a20abb5350ab0007763a602992aa0d4b1550ae054ba39377eb2"
   }
  ],
  "notes": {
   "ko": [
-   "AH-64 아파치가 쉘터 곁에 있습니다. 두 사람이 타고, 공격하라고 하면 떠서 기관포와 로켓으로 싸웁니다. 그냥 보내면 가는 길에는 쏘지 않고, 떠오를 때와 내려앉을 때만 쏩니다",
-   "수리온을 새로 만들었고, 쉘터 옆 강가에 28 m 요트가 있습니다. 배가 제자리에서 못 나가던 것과 강이 막혀 있던 곳을 고쳐, 바다까지 갈 수 있습니다",
-   "고르기: 끌면 사람과 탈것이 함께 골라지고, 화면이 멀리 가도 풀리지 않으며, 멀리서도 명령을 듣습니다. 탈것도 Ctrl+숫자로 부대에 넣습니다. 큰 탈것은 몸 어디를 눌러도 됩니다",
-   "고른 차, 헬기, 배가 가는 길과 목적지가 M 지도와 미니맵에 보입니다. M 지도에서 탈것을 눌러도 골라집니다",
-   "태세: 중립은 제자리에서 감염자와 약탈자를 쏘고 쫓지 않습니다. 공격적은 쫓아가고, 수비적은 피합니다",
-   "주인공 선택 화면, 경호대, 시야 가림막을 없앴습니다. 화면에 들어온 적은 언제나 보입니다. 1번도 다른 번호와 같은 부대입니다",
-   "묶인 사람을 누르면 풀어 주기 단추가 나옵니다. 밖에 나간 사람은 알아서 먹고 마십니다. 그래서 그 단추는 뺐습니다",
-   "사건이 스물넷으로 늘었습니다. 편지, 하룻밤 손님, 눈 오는 날",
-   "안개 낀 날의 안개가 다시 보입니다"
+   "흑복: 사람을 고르고 V를 누르면 검은 전투복을 입습니다. 다시 누르면 평소 옷입니다. 얼굴 사진도 흑복으로 나옵니다",
+   "소음기: 사람을 고르고 C를 누르면 총에 답니다. 총소리가 60 m 대신 21 m까지만 들려서 감염자가 덜 몰려옵니다. 처음에 네 개가 마당에 있고, 공방에서 더 만듭니다",
+   "밤에도 사람의 윤곽이 달빛으로 보이고, 밤이 조금 밝아졌습니다",
+   "옷 사이로 살이 비쳐 보이던 것을 모든 사람에게서 고쳤습니다",
+   "쓰지 않던 부르기 창(O)을 없앴습니다"
   ],
   "en": [
-   "An AH-64 Apache stands by the shelter. Two people fly it. Told to attack, it stays up and fights with its gun and rockets. Just sent somewhere, it holds its fire on the way and only fires while it rises and lands",
-   "The Surion is made anew, and a 28 m yacht lies by the shelter. Boats get away from every berth now, and the river is open down to the sea",
-   "Choosing: a box takes people and vehicles together, they stay chosen when the picture moves away, and they hear orders from afar. Ctrl and a number makes a group of vehicles too. Click a large vehicle anywhere on its body",
-   "The way and the goal of a chosen car, helicopter or boat show on the map (M) and on the small map. A click on a vehicle on the map chooses it",
-   "Stances: neutral fires at infected and raiders from where it stands and does not chase. Aggressive goes after them, defensive keeps away",
-   "No choice of a hero, no bodyguard and no fog any more. Whoever is on the picture is seen. 1 is a group like the others",
-   "Click somebody whose hands are tied for a button to untie them. Those who are out eat and drink by themselves, so those buttons are gone",
-   "Twenty-four things that can happen: letters, guests for a night, a day of snow",
-   "Fog can be seen again on foggy days"
+   "Black uniform: choose people and press V. Again for their usual clothes. Their faces show it too",
+   "Suppressor: choose people and press C. Shots are heard 21 m away instead of 60 m, and fewer infected come. Four lie in the yard, the workshop makes more",
+   "At night the moon draws the outline of people, and nights are a little brighter",
+   "No skin shows through anybody's clothes any more",
+   "The window that called people (O) is gone"
   ]
  },
  "page": "https://github.com/YoongeonChoi/dawn-descent-updates"
