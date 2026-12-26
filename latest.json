@@ -1,27 +1,33 @@
 {
- "version": "2.2.1",
+ "version": "2.3.0",
  "base": "1.2.0",
  "files": [
   {
-   "name": "2.2.1-1.pck",
-   "size": 45778208,
-   "sha256": "14c80d0508493a20abb5350ab0007763a602992aa0d4b1550ae054ba39377eb2"
+   "name": "2.3.0-1.pck",
+   "size": 51096172,
+   "sha256": "18e71c8b4daa9a16e7f28f3d2cb0bc660c5ac44a4a766838ab84f480a89c2de6"
   }
  ],
  "notes": {
   "ko": [
-   "흑복: 사람을 고르고 V를 누르면 검은 전투복을 입습니다. 다시 누르면 평소 옷입니다. 얼굴 사진도 흑복으로 나옵니다",
-   "소음기: 사람을 고르고 C를 누르면 총에 답니다. 총소리가 60 m 대신 21 m까지만 들려서 감염자가 덜 몰려옵니다. 처음에 네 개가 마당에 있고, 공방에서 더 만듭니다",
-   "밤에도 사람의 윤곽이 달빛으로 보이고, 밤이 조금 밝아졌습니다",
-   "옷 사이로 살이 비쳐 보이던 것을 모든 사람에게서 고쳤습니다",
-   "쓰지 않던 부르기 창(O)을 없앴습니다"
+   "무법자 무리가 다섯이 되었습니다. 붉은 이리, 검은 톱니, 소금쥐, 밤까마귀, 그리고 여섯뿐인 흰서리. 막사와 옷이 저마다 다르고, 습격 소식이 어느 무리인지 말합니다",
+   "지역이 세 종류입니다. 무법자의 땅, 쉘터의 땅, 서로 싸우는 땅. 땅마다 순찰이 다니고, 싸우는 땅에서는 정말로 싸웁니다. M 지도에 색으로 보입니다",
+   "싸우는 땅에서 무법자를 함께 물리치면 그 쉘터와 사이가 좋아집니다",
+   "사람이 사는 외딴집이 마흔 채 늘었습니다. 농가, 돌담집, 컨테이너집, 통나무집. 밤이면 창에 불이 켜집니다",
+   "감염자가 마을에서 약 1.8배, 들에서 약 2배로 늘었습니다. 길에는 지나가는 사람들이 있습니다. 쉬움에서는 덜 늘어납니다",
+   "세단, SUV, 해치백, 승합차, 택시, 경찰차를 새로 만들었습니다",
+   "싸울 때 화면이 뚝뚝 끊기던 것을 고쳤습니다",
+   "감염자와 사람이 아주 많을 때 소음기를 단 사람이 그려지지 않던 것을 고쳤습니다"
   ],
   "en": [
-   "Black uniform: choose people and press V. Again for their usual clothes. Their faces show it too",
-   "Suppressor: choose people and press C. Shots are heard 21 m away instead of 60 m, and fewer infected come. Four lie in the yard, the workshop makes more",
-   "At night the moon draws the outline of people, and nights are a little brighter",
-   "No skin shows through anybody's clothes any more",
-   "The window that called people (O) is gone"
+   "Five bands of outlaws: the Red Wolves, the Black Cogs, the Salt Rats, the Night Crows and the White Frost, who are only six. Each has a camp and clothes of its own, and the news of a raid says who comes",
+   "Three kinds of land: that of outlaws, that of a shelter, and that both fight over. Patrols walk everywhere, and where both do they really fight. The map (M) shows them in colours",
+   "Beat outlaws together with a shelter and it thinks better of us",
+   "Forty more lonely houses with people: farms, stone walls, containers and logs. Their windows are lit at night",
+   "About 1.8 times as many infected in towns and twice as many in the open country, and people who walk along the roads. Fewer of them on easy",
+   "The saloon, the family car, the small one, the van, the taxi and the patrol car are made anew, in all their colours",
+   "The picture no longer stutters in fights",
+   "In very large crowds people with suppressors are drawn again"
   ]
  },
  "page": "https://github.com/YoongeonChoi/dawn-descent-updates"
