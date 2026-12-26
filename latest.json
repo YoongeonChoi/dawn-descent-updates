@@ -1,31 +1,31 @@
 {
- "version": "2.0.3",
+ "version": "2.1.0",
  "base": "1.2.0",
  "files": [
   {
-   "name": "2.0.3-1.pck",
-   "size": 36985080,
-   "sha256": "4dcfd7189a3a989c6490dd7395ec3f557ea4a8d2f5eca74aead738ae53b05145"
+   "name": "2.1.0-1.pck",
+   "size": 39987960,
+   "sha256": "435379a21d21561329f022ef3d374090352132afd846ff4af08592b67bd22047"
   }
  ],
  "notes": {
   "ko": [
+   "사건: 하루에 한두 번 주민들 사이에 일이 생기고, 어떻게 할지 묻습니다(말다툼, 배우고 싶은 사람, 혼자 먹는 밥, 아이가 배울 것 등 열네 가지). 오른쪽 위의 '할 이야기'를 누르면 열립니다. 무엇이 얼마나 바뀌는지 고르기 전에 보이고, 놓쳐도 잃는 것은 없습니다",
+   "초상화가 없는 사람도 얼굴이 또렷합니다. 게임 속 3D 인물을 가까이서 찍은 그림입니다",
+   "위쪽 자원 줄에 경유가 보입니다. 큰 수는 1.2만처럼 짧게 적습니다",
+   "공사장 창과 가족 화면을 열 때마다 메모리가 조금씩 남던 버그를 고쳤습니다",
    "시간을 멈추거나 2배, 4배로 돌릴 수 있습니다. 시계 옆 버튼이나 숫자 1 왼쪽 키(멈춤), -와 = 키를 씁니다. 멈춰 있어도 화면을 움직이고 명령을 내릴 수 있습니다",
    "다른 곳을 보는 동안 습격이 한순간에 끝나 버리던 것을 고쳤습니다. 이제 45초를 세어 알리고, 그 안에 쉘터를 보면 직접 지휘할 수 있습니다",
-   "쓰러진 우리 사람이 화면 밖으로 나가는 순간 죽던 것을 고쳤습니다. 그 자리에서 기다리고, 미니맵에 붉은 고리로 보입니다",
-   "파밍에서 가져온 연료통이 창고의 경유가 됩니다. 한 통이 20 L입니다",
-   "WASD로 화면이 움직입니다(화살표, 화면 끝, 가운데 버튼 끌기도 됩니다). 지도 창도 같습니다. 명령 칸의 키는 그 둘레로 옮겼습니다: Q E R T / F G H J / Z X C V",
-   "새 게임에서 무엇을 하면 되는지 하나씩 알려 주는 안내가 화면에 나오지 않던 버그를 고쳤습니다",
-   "2.0부터는 주인공 없이 쉘터를 지휘합니다. 끌어서 고르고, 오른쪽 클릭으로 보냅니다. 전에 하던 저장도 이어집니다"
+   "WASD로 화면이 움직입니다(화살표, 화면 끝, 가운데 버튼 끌기도 됩니다). 지도 창도 같습니다. 명령 칸의 키는 그 둘레로 옮겼습니다: Q E R T / F G H J / Z X C V"
   ],
   "en": [
+   "Things happen between your people once or twice a day, and they ask what to do: a quarrel, somebody who wants to learn, a lonely meal, what a child should study, fourteen in all. Click 'To talk about' in the upper right corner. You see what every answer changes before you choose, and nothing is lost when you miss it",
+   "People without a portrait have clear faces now, taken from their models",
+   "Diesel is shown in the row at the top, and large numbers are written short",
+   "Windows of building sites and families left a little memory behind each time. No longer",
    "Time can stand still, or run two or four times as fast: the buttons beside the clock, or the key left of the 1 (stop), - and =. While it stands still you can look around and give orders",
    "A raid was over in an instant while you looked elsewhere. Now it is announced and waits for 45 seconds, so that you can lead the defence yourself",
-   "Our wounded died the moment they were out of sight. Now they wait where they lie, with a red ring on the small map",
-   "Fuel cans that foragers bring home fill the shelter's diesel, 20 l each",
-   "WASD moves the picture (so do the arrows, the edge of the screen and dragging with the middle button), and the map as well. The keys of the command card moved around them: Q E R T / F G H J / Z X C V",
-   "The guidance that tells what to try next in a new game was not shown. Now it is",
-   "Since 2.0 you command a shelter without a character of your own. Drag to choose, right click to send. Older saved games go on"
+   "WASD moves the picture (so do the arrows, the edge of the screen and dragging with the middle button), and the map as well. The keys of the command card moved around them: Q E R T / F G H J / Z X C V"
   ]
  },
  "page": "https://github.com/YoongeonChoi/dawn-descent-updates"
