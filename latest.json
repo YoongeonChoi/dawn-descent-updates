@@ -1,37 +1,21 @@
 {
- "version": "2.3.1",
+ "version": "2.3.2",
  "base": "1.2.0",
  "files": [
   {
-   "name": "2.3.1-1.pck",
-   "size": 51200224,
-   "sha256": "cc39cede605507a5d5bf86f2580750a326e8898c38c0aaaea559eed711f28cba"
+   "name": "2.3.2-1.pck",
+   "size": 51202336,
+   "sha256": "8ce49cdc2dc0ace1b6040446cca7422e045c32f2f98646a2934526973e07d161"
   }
  ],
  "notes": {
   "ko": [
-   "다른 사람과 다시 이야기할 수 있습니다. 아무도 고르지 않고 바깥 사람을 누르면 말 걸기가 나오고, 우리 사람을 고른 채 오른쪽 클릭하면 그 사람이 걸어가서 말을 겁니다",
-   "말하는 사람의 교섭 능력이 설득에 반영됩니다. 함께 살기로 한 사람은 스스로 쉘터로 갑니다. 우리 주민에게도 말 걸기 단추가 생겼습니다",
-   "묶인 사람을 들쳐 업을 수 있습니다. 묶인 사람을 누르거나, 우리 사람을 고르고 오른쪽 클릭하세요. 메고 있는 동안에는 뛰지도 쏘지도 못합니다. Z로 내려놓습니다",
-   "업은 채로 차에 타면 함께 타고, 감옥을 오른쪽 클릭하면 감방에 넣습니다. 쉘터에 돌아오면 알아서 감방에 넣거나, 잡혀 있던 사람이면 풀어 줍니다",
-   "울타리 밖에 지은 논과 작업장에서 아무도 일하지 않던 것을 고쳤습니다",
-   "포로에게 우리 사람이 되라고 하거나 몸값을 받고 돌려보내는 단추가 듣지 않던 것을 고쳤습니다",
-   "교류하러 간 두 사람이 만나지 못하고 말없이 흩어지던 것을 고쳤습니다",
-   "습격이 끝난 뒤에도 경보가 꺼지지 않아, 쉘터가 며칠씩 멈춰 있던 것을 고쳤습니다. 남은 습격자는 온 길로 물러갑니다",
-   "마당 안으로 적이 들어오면, 무장한 사람들이 담을 지키다 돌아서서 그 적을 찾아갑니다",
-   "영어로 비어 있던 글을 모두 채웠습니다"
+   "묶인 사람을 차에 태우고 화면을 다른 곳으로 돌리면, 그 사람만 길가에 내려지던 것을 고쳤습니다. 이제 끝까지 함께 갑니다",
+   "차가 쉘터에 도착하면 우리가 잡은 사람은 빈 감방으로 데려가고, 약탈자에게 잡혀 있던 사람은 풀어 줍니다"
   ],
   "en": [
-   "One can talk with others again. Click somebody outside with nobody chosen, or choose one of ours and click them with the right button: they walk up and speak",
-   "The one who speaks brings their own way with words. Whoever agrees to live with us goes to the shelter by themselves. Our own residents have a Talk button too",
-   "Somebody with tied hands can be carried over the shoulder: click them, or choose one of ours and use the right button. Nobody runs or shoots like that. Z puts them down",
-   "Get into a car and they come along, click a prison with the right button and they go into a cell. Back at the shelter they are locked up, or untied if raiders held them",
-   "People work again in paddies and workshops that stand outside of the fence",
-   "The buttons that ask a captive to join us or send them home for ransom work again",
-   "Two people who are to spend time with each other now do meet",
-   "The alarm ends when an attack is over. It used to go on, and the shelter stood still for days. What is left of the raiders withdraws the way they came",
-   "When an enemy gets into the yard, those with rifles leave the fence and go after them",
-   "No English text is missing any more"
+   "Somebody with tied hands who sits in a car stays in it when one looks elsewhere. They used to be left at the side of the road",
+   "When the car reaches the shelter, a captive is brought to a free cell, and whoever the raiders held is untied"
   ]
  },
  "page": "https://github.com/YoongeonChoi/dawn-descent-updates"
