@@ -1,31 +1,35 @@
 {
- "version": "2.1.1",
+ "version": "2.2.0",
  "base": "1.2.0",
  "files": [
   {
-   "name": "2.1.1-1.pck",
-   "size": 40700980,
-   "sha256": "f0ffb5b3334a1a4e4bd3f3c3c83ee527c064d0fcc78f7ecfea7ef2575be5b2b3"
+   "name": "2.2.0-1.pck",
+   "size": 44181360,
+   "sha256": "b6cfa28958e029a2590181ab7e227761fd98dbaaa53b566f42f1400e1bb32256"
   }
  ],
  "notes": {
   "ko": [
-   "고급 세단을 차체부터 새로 만들었고, 고급 SUV를 더했습니다. 곧게 선 앞면과 두 칸 그릴, 나뉜 등, 유리 지붕, 그리고 떠 있는 지붕과 세로 뒷등입니다",
-   "모든 종류의 탈것 스물아홉 대가 쉘터에 줄지어 서 있습니다. 고급 세단과 승용차는 안마당에, 나머지는 정문 옆 울타리 밖에, 배는 강가에 있습니다. 기름은 가득합니다. 하던 저장에서도 쉘터를 보면 들어옵니다",
-   "탈것 창: 아무도 고르지 않았을 때 J를 누르면 모든 탈것이 그림으로 보입니다. 누르면 그 탈것을 고르고 그곳을 비춥니다",
-   "빈 탈것을 고르고 땅을 오른쪽 클릭하면, 가까운 사람이 와서 타고 몹니다. 전에는 아무 일도 없었습니다",
-   "헬기에도 처음 타는 사람이 조종석에 앉고, 누구나 몰 수 있습니다. 전에는 자격이 없으면 승객 칸에 앉아 헬기가 움직이지 않았습니다",
-   "사람 부르기(명령 칸과 O 키)를 뺐습니다. 골라서 오른쪽 클릭으로 보냅니다",
-   "사건: 하루에 한두 번 주민들 사이에 일이 생기고, 어떻게 할지 묻습니다(말다툼, 배우고 싶은 사람, 혼자 먹는 밥, 아이가 배울 것 등 열네 가지). 오른쪽 위의 '할 이야기'를 누르면 열립니다. 무엇이 얼마나 바뀌는지 고르기 전에 보이고, 놓쳐도 잃는 것은 없습니다"
+   "AH-64 아파치가 쉘터 곁에 있습니다. 두 사람이 타고, 공격하라고 하면 떠서 기관포와 로켓으로 싸웁니다. 그냥 보내면 가는 길에는 쏘지 않고, 떠오를 때와 내려앉을 때만 쏩니다",
+   "수리온을 새로 만들었고, 쉘터 옆 강가에 28 m 요트가 있습니다. 배가 제자리에서 못 나가던 것과 강이 막혀 있던 곳을 고쳐, 바다까지 갈 수 있습니다",
+   "고르기: 끌면 사람과 탈것이 함께 골라지고, 화면이 멀리 가도 풀리지 않으며, 멀리서도 명령을 듣습니다. 탈것도 Ctrl+숫자로 부대에 넣습니다. 큰 탈것은 몸 어디를 눌러도 됩니다",
+   "고른 차, 헬기, 배가 가는 길과 목적지가 M 지도와 미니맵에 보입니다. M 지도에서 탈것을 눌러도 골라집니다",
+   "태세: 중립은 제자리에서 감염자와 약탈자를 쏘고 쫓지 않습니다. 공격적은 쫓아가고, 수비적은 피합니다",
+   "주인공 선택 화면, 경호대, 시야 가림막을 없앴습니다. 화면에 들어온 적은 언제나 보입니다. 1번도 다른 번호와 같은 부대입니다",
+   "묶인 사람을 누르면 풀어 주기 단추가 나옵니다. 밖에 나간 사람은 알아서 먹고 마십니다. 그래서 그 단추는 뺐습니다",
+   "사건이 스물넷으로 늘었습니다. 편지, 하룻밤 손님, 눈 오는 날",
+   "안개 낀 날의 안개가 다시 보입니다"
   ],
   "en": [
-   "The luxury sedans have bodies of their own now, and a luxury SUV joins them: an upright face with a split grille and lamps, a roof of glass, and on the SUV a floating roof and upright tail lamps",
-   "One of every kind of vehicle, twenty-nine in all, stands at the shelter: luxury sedans and cars in the yard, the others outside the fence beside the gate, boats on the river. The tanks are full. Older saved games get them too, once you look at the shelter",
-   "A window of all vehicles: press J with nobody chosen. A click chooses one and looks at it",
-   "Choose an empty vehicle and right click on the ground: somebody near comes, gets in and drives. Before, nothing happened",
-   "Whoever gets into a helicopter first takes the stick, and anybody can fly it. Before, those without a licence sat down in the back and it stayed where it was",
-   "Calling people (a field of the card, and the O key) is gone. Choose them and right click to send them",
-   "Things happen between your people once or twice a day, and they ask what to do: a quarrel, somebody who wants to learn, a lonely meal, what a child should study, fourteen in all. Click 'To talk about' in the upper right corner. You see what every answer changes before you choose, and nothing is lost when you miss it"
+   "An AH-64 Apache stands by the shelter. Two people fly it. Told to attack, it stays up and fights with its gun and rockets. Just sent somewhere, it holds its fire on the way and only fires while it rises and lands",
+   "The Surion is made anew, and a 28 m yacht lies by the shelter. Boats get away from every berth now, and the river is open down to the sea",
+   "Choosing: a box takes people and vehicles together, they stay chosen when the picture moves away, and they hear orders from afar. Ctrl and a number makes a group of vehicles too. Click a large vehicle anywhere on its body",
+   "The way and the goal of a chosen car, helicopter or boat show on the map (M) and on the small map. A click on a vehicle on the map chooses it",
+   "Stances: neutral fires at infected and raiders from where it stands and does not chase. Aggressive goes after them, defensive keeps away",
+   "No choice of a hero, no bodyguard and no fog any more. Whoever is on the picture is seen. 1 is a group like the others",
+   "Click somebody whose hands are tied for a button to untie them. Those who are out eat and drink by themselves, so those buttons are gone",
+   "Twenty-four things that can happen: letters, guests for a night, a day of snow",
+   "Fog can be seen again on foggy days"
   ]
  },
  "page": "https://github.com/YoongeonChoi/dawn-descent-updates"
