@@ -1,21 +1,25 @@
 {
- "version": "2.3.2",
+ "version": "2.4.0",
  "base": "1.2.0",
  "files": [
   {
-   "name": "2.3.2-1.pck",
-   "size": 51202336,
-   "sha256": "8ce49cdc2dc0ace1b6040446cca7422e045c32f2f98646a2934526973e07d161"
+   "name": "2.4.0-1.pck",
+   "size": 55162280,
+   "sha256": "177d0c4515093b411300bf2cd003b0ecce3f398f571f63ad44fdc8906b2476dc"
   }
  ],
  "notes": {
   "ko": [
-   "묶인 사람을 차에 태우고 화면을 다른 곳으로 돌리면, 그 사람만 길가에 내려지던 것을 고쳤습니다. 이제 끝까지 함께 갑니다",
-   "차가 쉘터에 도착하면 우리가 잡은 사람은 빈 감방으로 데려가고, 약탈자에게 잡혀 있던 사람은 풀어 줍니다"
+   "요트를 화려하게 새로 만들었습니다. 남색 선체에 금색 줄, 흰 갑판 세 층, 뱃머리의 온수 욕조, 빛나는 춤 무대와 디제이 자리, 바와 불자리, 수영장, 파라솔, 제트스키까지 있습니다",
+   "밤이 되면 요트에 불이 켜집니다. 창문, 줄 전구, 무대, 수영장이 빛나고 둘레의 물에도 빛이 번집니다. 연료가 없으면 켜지지 않습니다",
+   "요트에 탄 사람들이 갑판의 자리에 앉아 있는 것이 보입니다",
+   "고무보트와 어선에 탄 사람이 보이지 않던 것을 고쳤습니다"
   ],
   "en": [
-   "Somebody with tied hands who sits in a car stays in it when one looks elsewhere. They used to be left at the side of the road",
-   "When the car reaches the shelter, a captive is brought to a free cell, and whoever the raiders held is untied"
+   "The yacht is made anew, and it is splendid: a blue hull with gold, three white decks, a hot tub on the bow, a floor of light with a desk for music, a bar and a fire, a pool, a parasol and a jet ski",
+   "At night its lamps come on. Windows, strings of bulbs, the floor and the pool shine, and so does the water around. Without fuel it stays dark",
+   "Whoever is on board of the yacht is seen on its decks",
+   "People in rubber boats and fishing boats are seen again"
   ]
  },
  "page": "https://github.com/YoongeonChoi/dawn-descent-updates"
