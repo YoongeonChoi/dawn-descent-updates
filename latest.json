@@ -1,33 +1,37 @@
 {
- "version": "2.3.0",
+ "version": "2.3.1",
  "base": "1.2.0",
  "files": [
   {
-   "name": "2.3.0-1.pck",
-   "size": 51096172,
-   "sha256": "18e71c8b4daa9a16e7f28f3d2cb0bc660c5ac44a4a766838ab84f480a89c2de6"
+   "name": "2.3.1-1.pck",
+   "size": 51200224,
+   "sha256": "cc39cede605507a5d5bf86f2580750a326e8898c38c0aaaea559eed711f28cba"
   }
  ],
  "notes": {
   "ko": [
-   "무법자 무리가 다섯이 되었습니다. 붉은 이리, 검은 톱니, 소금쥐, 밤까마귀, 그리고 여섯뿐인 흰서리. 막사와 옷이 저마다 다르고, 습격 소식이 어느 무리인지 말합니다",
-   "지역이 세 종류입니다. 무법자의 땅, 쉘터의 땅, 서로 싸우는 땅. 땅마다 순찰이 다니고, 싸우는 땅에서는 정말로 싸웁니다. M 지도에 색으로 보입니다",
-   "싸우는 땅에서 무법자를 함께 물리치면 그 쉘터와 사이가 좋아집니다",
-   "사람이 사는 외딴집이 마흔 채 늘었습니다. 농가, 돌담집, 컨테이너집, 통나무집. 밤이면 창에 불이 켜집니다",
-   "감염자가 마을에서 약 1.8배, 들에서 약 2배로 늘었습니다. 길에는 지나가는 사람들이 있습니다. 쉬움에서는 덜 늘어납니다",
-   "세단, SUV, 해치백, 승합차, 택시, 경찰차를 새로 만들었습니다",
-   "싸울 때 화면이 뚝뚝 끊기던 것을 고쳤습니다",
-   "감염자와 사람이 아주 많을 때 소음기를 단 사람이 그려지지 않던 것을 고쳤습니다"
+   "다른 사람과 다시 이야기할 수 있습니다. 아무도 고르지 않고 바깥 사람을 누르면 말 걸기가 나오고, 우리 사람을 고른 채 오른쪽 클릭하면 그 사람이 걸어가서 말을 겁니다",
+   "말하는 사람의 교섭 능력이 설득에 반영됩니다. 함께 살기로 한 사람은 스스로 쉘터로 갑니다. 우리 주민에게도 말 걸기 단추가 생겼습니다",
+   "묶인 사람을 들쳐 업을 수 있습니다. 묶인 사람을 누르거나, 우리 사람을 고르고 오른쪽 클릭하세요. 메고 있는 동안에는 뛰지도 쏘지도 못합니다. Z로 내려놓습니다",
+   "업은 채로 차에 타면 함께 타고, 감옥을 오른쪽 클릭하면 감방에 넣습니다. 쉘터에 돌아오면 알아서 감방에 넣거나, 잡혀 있던 사람이면 풀어 줍니다",
+   "울타리 밖에 지은 논과 작업장에서 아무도 일하지 않던 것을 고쳤습니다",
+   "포로에게 우리 사람이 되라고 하거나 몸값을 받고 돌려보내는 단추가 듣지 않던 것을 고쳤습니다",
+   "교류하러 간 두 사람이 만나지 못하고 말없이 흩어지던 것을 고쳤습니다",
+   "습격이 끝난 뒤에도 경보가 꺼지지 않아, 쉘터가 며칠씩 멈춰 있던 것을 고쳤습니다. 남은 습격자는 온 길로 물러갑니다",
+   "마당 안으로 적이 들어오면, 무장한 사람들이 담을 지키다 돌아서서 그 적을 찾아갑니다",
+   "영어로 비어 있던 글을 모두 채웠습니다"
   ],
   "en": [
-   "Five bands of outlaws: the Red Wolves, the Black Cogs, the Salt Rats, the Night Crows and the White Frost, who are only six. Each has a camp and clothes of its own, and the news of a raid says who comes",
-   "Three kinds of land: that of outlaws, that of a shelter, and that both fight over. Patrols walk everywhere, and where both do they really fight. The map (M) shows them in colours",
-   "Beat outlaws together with a shelter and it thinks better of us",
-   "Forty more lonely houses with people: farms, stone walls, containers and logs. Their windows are lit at night",
-   "About 1.8 times as many infected in towns and twice as many in the open country, and people who walk along the roads. Fewer of them on easy",
-   "The saloon, the family car, the small one, the van, the taxi and the patrol car are made anew, in all their colours",
-   "The picture no longer stutters in fights",
-   "In very large crowds people with suppressors are drawn again"
+   "One can talk with others again. Click somebody outside with nobody chosen, or choose one of ours and click them with the right button: they walk up and speak",
+   "The one who speaks brings their own way with words. Whoever agrees to live with us goes to the shelter by themselves. Our own residents have a Talk button too",
+   "Somebody with tied hands can be carried over the shoulder: click them, or choose one of ours and use the right button. Nobody runs or shoots like that. Z puts them down",
+   "Get into a car and they come along, click a prison with the right button and they go into a cell. Back at the shelter they are locked up, or untied if raiders held them",
+   "People work again in paddies and workshops that stand outside of the fence",
+   "The buttons that ask a captive to join us or send them home for ransom work again",
+   "Two people who are to spend time with each other now do meet",
+   "The alarm ends when an attack is over. It used to go on, and the shelter stood still for days. What is left of the raiders withdraws the way they came",
+   "When an enemy gets into the yard, those with rifles leave the fence and go after them",
+   "No English text is missing any more"
   ]
  },
  "page": "https://github.com/YoongeonChoi/dawn-descent-updates"
