@@ -1,28 +1,30 @@
 {
- "version": "2.0.2",
+ "version": "2.0.3",
  "base": "1.2.0",
  "files": [
   {
-   "name": "2.0.2-1.pck",
-   "size": 36949292,
-   "sha256": "3a00d2fb2d2a8b3b765fa75a8f4e3cb12d3682e7979ff9ffef4ef0ed68028a27"
+   "name": "2.0.3-1.pck",
+   "size": 36985080,
+   "sha256": "4dcfd7189a3a989c6490dd7395ec3f557ea4a8d2f5eca74aead738ae53b05145"
   }
  ],
  "notes": {
   "ko": [
+   "시간을 멈추거나 2배, 4배로 돌릴 수 있습니다. 시계 옆 버튼이나 숫자 1 왼쪽 키(멈춤), -와 = 키를 씁니다. 멈춰 있어도 화면을 움직이고 명령을 내릴 수 있습니다",
+   "다른 곳을 보는 동안 습격이 한순간에 끝나 버리던 것을 고쳤습니다. 이제 45초를 세어 알리고, 그 안에 쉘터를 보면 직접 지휘할 수 있습니다",
+   "쓰러진 우리 사람이 화면 밖으로 나가는 순간 죽던 것을 고쳤습니다. 그 자리에서 기다리고, 미니맵에 붉은 고리로 보입니다",
+   "파밍에서 가져온 연료통이 창고의 경유가 됩니다. 한 통이 20 L입니다",
    "WASD로 화면이 움직입니다(화살표, 화면 끝, 가운데 버튼 끌기도 됩니다). 지도 창도 같습니다. 명령 칸의 키는 그 둘레로 옮겼습니다: Q E R T / F G H J / Z X C V",
    "새 게임에서 무엇을 하면 되는지 하나씩 알려 주는 안내가 화면에 나오지 않던 버그를 고쳤습니다",
-   "비탈에서는 사람과 차가 느려지고 무거운 차일수록 더 느립니다. 헬기는 가파른 곳에 내리지 않습니다. 높은 땅에서 쏜 총알이 지나치게 멀리 가던 것을 고쳤습니다",
-   "불면자의 옷이 일곱 벌에서 스물다섯 벌로 늘었습니다",
-   "창을 내렸다 올린 뒤 차가 보이지 않을 수 있던 버그를 고쳤습니다",
    "2.0부터는 주인공 없이 쉘터를 지휘합니다. 끌어서 고르고, 오른쪽 클릭으로 보냅니다. 전에 하던 저장도 이어집니다"
   ],
   "en": [
+   "Time can stand still, or run two or four times as fast: the buttons beside the clock, or the key left of the 1 (stop), - and =. While it stands still you can look around and give orders",
+   "A raid was over in an instant while you looked elsewhere. Now it is announced and waits for 45 seconds, so that you can lead the defence yourself",
+   "Our wounded died the moment they were out of sight. Now they wait where they lie, with a red ring on the small map",
+   "Fuel cans that foragers bring home fill the shelter's diesel, 20 l each",
    "WASD moves the picture (so do the arrows, the edge of the screen and dragging with the middle button), and the map as well. The keys of the command card moved around them: Q E R T / F G H J / Z X C V",
    "The guidance that tells what to try next in a new game was not shown. Now it is",
-   "People and cars are slower on slopes, heavy cars most of all. Helicopters do not land on steep ground. Bullets shot from high land no longer fly far too far",
-   "The infected wear twenty-five sets of clothes instead of seven",
-   "Cars could be gone after the window had been minimised. No longer",
    "Since 2.0 you command a shelter without a character of your own. Drag to choose, right click to send. Older saved games go on"
   ]
  },
