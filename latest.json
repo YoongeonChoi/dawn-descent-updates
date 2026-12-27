@@ -1,25 +1,33 @@
 {
- "version": "2.4.0",
+ "version": "2.5.0",
  "base": "1.2.0",
  "files": [
   {
-   "name": "2.4.0-1.pck",
-   "size": 55162280,
-   "sha256": "177d0c4515093b411300bf2cd003b0ecce3f398f571f63ad44fdc8906b2476dc"
+   "name": "2.5.0-1.pck",
+   "size": 53835816,
+   "sha256": "d9d4552723fb84f13a26126af83b52d382b9e77d023c56c3defea36b3e26d5bc"
   }
  ],
  "notes": {
   "ko": [
-   "요트를 화려하게 새로 만들었습니다. 남색 선체에 금색 줄, 흰 갑판 세 층, 뱃머리의 온수 욕조, 빛나는 춤 무대와 디제이 자리, 바와 불자리, 수영장, 파라솔, 제트스키까지 있습니다",
-   "밤이 되면 요트에 불이 켜집니다. 창문, 줄 전구, 무대, 수영장이 빛나고 둘레의 물에도 빛이 번집니다. 연료가 없으면 켜지지 않습니다",
-   "요트에 탄 사람들이 갑판의 자리에 앉아 있는 것이 보입니다",
-   "고무보트와 어선에 탄 사람이 보이지 않던 것을 고쳤습니다"
+   "사람을 묶어 데려갑니다. 사람을 고르고 상대를 오른쪽 버튼으로 누르면 묶기, 차에 태우기, 감방에 가두기, 원하는 자리로 데려가기를 고릅니다. 항복하거나 쓰러진 적뿐 아니라 어른 시민도 됩니다",
+   "차에 탄 묶인 사람을 누르고 땅을 누르면, 묶은 채로 내려 바로 그 자리에 놓습니다",
+   "정문 밖에 감옥이 처음부터 한 채 서 있습니다",
+   "외딴집과 마을 집에 젊은 부부가 많이 삽니다. 새로 나타나는 사람도 젊어졌습니다",
+   "다른 쉘터와 무법자 무리의 사람이 많아졌고, 싸워서 줄어도 날마다 조금씩 다시 모입니다",
+   "지도에 광산, 채석장, 벌목장, 주유소, 병원, 무법자의 막사가 그림으로 보입니다",
+   "가장 나중에 온 사람 한 명이 늘 제자리에 서 있던 버그를 고쳤습니다",
+   "요트가 더 가벼워졌습니다"
   ],
   "en": [
-   "The yacht is made anew, and it is splendid: a blue hull with gold, three white decks, a hot tub on the bow, a floor of light with a desk for music, a bar and a fire, a pool, a parasol and a jet ski",
-   "At night its lamps come on. Windows, strings of bulbs, the floor and the pool shine, and so does the water around. Without fuel it stays dark",
-   "Whoever is on board of the yacht is seen on its decks",
-   "People in rubber boats and fishing boats are seen again"
+   "Tie people up and take them along. Choose somebody and right-click whom you mean: tie up, into a car, into a cell, or to any place. Not only enemies who gave up or lie down, but any grown-up",
+   "Click somebody with tied hands in a car and then the ground: they are taken out and put down right there",
+   "A prison stands outside the gate from the start",
+   "Many young couples live in the houses, and newcomers are younger as well",
+   "Other shelters and bands of raiders have more people, and a few join every day when they have lost some",
+   "The map shows mines, quarries, sawmills, fuel, hospitals and the camps of raiders",
+   "Fixed: whoever came last always stood still",
+   "The yacht is lighter to draw"
   ]
  },
  "page": "https://github.com/YoongeonChoi/dawn-descent-updates"
