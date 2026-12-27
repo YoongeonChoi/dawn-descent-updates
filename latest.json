@@ -1,33 +1,21 @@
 {
- "version": "2.5.0",
+ "version": "2.5.1",
  "base": "1.2.0",
  "files": [
   {
-   "name": "2.5.0-1.pck",
-   "size": 53835816,
-   "sha256": "d9d4552723fb84f13a26126af83b52d382b9e77d023c56c3defea36b3e26d5bc"
+   "name": "2.5.1-1.pck",
+   "size": 53837640,
+   "sha256": "e7a92ad72807d415c3949743ed9c5d5edf80bde706817c87e80d8a52185b386f"
   }
  ],
  "notes": {
   "ko": [
-   "사람을 묶어 데려갑니다. 사람을 고르고 상대를 오른쪽 버튼으로 누르면 묶기, 차에 태우기, 감방에 가두기, 원하는 자리로 데려가기를 고릅니다. 항복하거나 쓰러진 적뿐 아니라 어른 시민도 됩니다",
-   "차에 탄 묶인 사람을 누르고 땅을 누르면, 묶은 채로 내려 바로 그 자리에 놓습니다",
-   "정문 밖에 감옥이 처음부터 한 채 서 있습니다",
-   "외딴집과 마을 집에 젊은 부부가 많이 삽니다. 새로 나타나는 사람도 젊어졌습니다",
-   "다른 쉘터와 무법자 무리의 사람이 많아졌고, 싸워서 줄어도 날마다 조금씩 다시 모입니다",
-   "지도에 광산, 채석장, 벌목장, 주유소, 병원, 무법자의 막사가 그림으로 보입니다",
-   "가장 나중에 온 사람 한 명이 늘 제자리에 서 있던 버그를 고쳤습니다",
-   "요트가 더 가벼워졌습니다"
+   "지도에서 창고와 기지의 이름이 마을 이름과 겹치지 않습니다",
+   "지도 왼쪽의 설명에 바탕이 생겨 잘 읽힙니다"
   ],
   "en": [
-   "Tie people up and take them along. Choose somebody and right-click whom you mean: tie up, into a car, into a cell, or to any place. Not only enemies who gave up or lie down, but any grown-up",
-   "Click somebody with tied hands in a car and then the ground: they are taken out and put down right there",
-   "A prison stands outside the gate from the start",
-   "Many young couples live in the houses, and newcomers are younger as well",
-   "Other shelters and bands of raiders have more people, and a few join every day when they have lost some",
-   "The map shows mines, quarries, sawmills, fuel, hospitals and the camps of raiders",
-   "Fixed: whoever came last always stood still",
-   "The yacht is lighter to draw"
+   "On the map the names of stores and bases no longer cover those of the towns",
+   "The key on the left of the map has a plate behind it and is easy to read"
   ]
  },
  "page": "https://github.com/YoongeonChoi/dawn-descent-updates"
